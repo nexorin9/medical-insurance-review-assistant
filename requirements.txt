@@ -1,0 +1,5 @@
+npyscreen
+openai
+rich
+pytest
+pytest-mock

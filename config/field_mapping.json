@@ -1,0 +1,8 @@
+{
+  "patient_name": "patient_name",
+  "drug_name": "drug_name",
+  "dosage": "dosage",
+  "department": "department",
+  "appeal_reason": "appeal_reason",
+  "case_id": "case_id"
+}
